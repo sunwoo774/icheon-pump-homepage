@@ -1,0 +1,320 @@
+/* ============================================================
+   이천 지하수 모터펌프 출장수리 - 파워펌프 서비스센터
+   디자인 컨셉: "도자기 갤러리" 모노크롬 + 낙관(도장) 레드
+   (가평=네이비+골드·글래스, 홍천=딥그린+코랄·세리프, 남양주=차콜+오렌지·모노스페이스,
+    광주=코발트+테라코타·벤토그리드, 여주=버건디+골드·에디토리얼 과 구분되는
+    화이트/그레이 모노크롬 + 낙관 레드 포인트, 무각(radius 0), 아이콘 없는 타이포 중심)
+   ============================================================ */
+
+:root{
+  --ink:#1A1A1A;
+  --ink-soft:#4D4D4D;
+  --ink-mute:#8C8C8C;
+  --paper:#FFFFFF;
+  --fog:#F4F3F1;
+  --line:#DEDBD6;
+  --red:#C81E3A;
+  --red-dark:#9E1730;
+  --red-bg:#FBE7EA;
+  --max:1120px;
+  --sans:'Pretendard Variable',Pretendard,-apple-system,'Malgun Gothic',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+body{
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:66px;
+  overflow-x:hidden;
+}
+h1,h2,h3,p,a{word-break:keep-all;overflow-wrap:break-word}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:64px 0}
+.kicker{
+  display:block;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-mute);margin-bottom:16px;
+}
+.kicker::before{content:"— "}
+h2{font-size:26px;font-weight:800;line-height:1.4;margin-bottom:12px;letter-spacing:-.01em}
+.sec-lead{color:var(--ink-soft);font-size:15px;margin-bottom:32px;max-width:580px}
+
+/* ---------- header (초미니멀) ---------- */
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);border-bottom:1px solid var(--ink)}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  height:64px;max-width:var(--max);margin:0 auto;padding:0 24px;
+}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15.5px;color:var(--ink);min-width:0}
+.logo .mark{
+  width:34px;height:34px;border-radius:50%;background:var(--red);
+  display:flex;align-items:center;justify-content:center;flex:none;
+}
+.logo .mark svg{width:17px;height:17px}
+.logo-text{min-width:0;display:flex;flex-direction:column}
+.logo-title{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:46vw}
+.logo small{font-weight:500;font-size:10.5px;color:var(--ink-mute);display:block;line-height:1.2;letter-spacing:.02em}
+.nav-links{display:none;align-items:center;gap:22px;list-style:none}
+.nav-links a{font-size:13px;font-weight:700;color:var(--ink-soft)}
+.nav-links a:hover{color:var(--red)}
+.nav-call{
+  display:none;align-items:center;gap:8px;
+  background:var(--ink);color:#fff;font-weight:700;font-size:13.5px;
+  padding:10px 18px;
+}
+.nav-call:hover{background:var(--red)}
+.menu-btn{
+  display:flex;align-items:center;justify-content:center;
+  width:40px;height:40px;border:1px solid var(--ink);
+  background:var(--paper);cursor:pointer;
+}
+.menu-btn svg{width:19px;height:19px;stroke:var(--ink)}
+.m-menu{display:none;border-top:1px solid var(--line);background:var(--paper)}
+.m-menu.open{display:block}
+.m-menu a{
+  display:block;padding:14px 24px;font-size:15px;font-weight:700;
+  color:var(--ink-soft);border-bottom:1px solid var(--line);
+}
+.m-menu a:last-child{border-bottom:none;color:var(--red);font-weight:800}
+
+/* ---------- hero (센터 정렬 갤러리형) ---------- */
+.hero{background:var(--paper);padding:72px 0 48px;text-align:center}
+.hero-in{max-width:760px;margin:0 auto;padding:0 24px}
+.seal{
+  width:56px;height:56px;border-radius:50%;border:2px solid var(--red);
+  display:flex;align-items:center;justify-content:center;margin:0 auto 24px;
+  font-size:15px;font-weight:800;color:var(--red);letter-spacing:.05em;
+}
+.hero h1{
+  font-weight:800;font-size:clamp(28px,7vw,46px);line-height:1.4;margin-bottom:20px;
+  letter-spacing:-.01em;color:var(--ink);
+}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero-sub{font-size:15.5px;color:var(--ink-soft);margin:0 auto 32px;max-width:520px}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-size:15px;font-weight:700;padding:14px 26px;
+  border:1px solid var(--ink);cursor:pointer;
+}
+.btn svg{width:18px;height:18px}
+.btn-call{background:var(--ink);color:#fff}
+.btn-call:hover{background:var(--red);border-color:var(--red)}
+.btn-kakao{background:#FEE500;color:#191919;border-color:#FEE500}
+.btn-kakao:hover{background:#f5dc00}
+.btn-outline{background:transparent;color:var(--ink)}
+.btn-outline:hover{background:var(--fog)}
+
+.stat-strip{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:0;margin-top:44px;
+  border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);
+}
+.stat-strip div{
+  padding:18px 22px;border-right:1px solid var(--line);text-align:center;flex:1 1 auto;min-width:110px;
+}
+.stat-strip div:last-child{border-right:none}
+.stat-strip strong{display:block;font-size:20px;font-weight:800;color:var(--ink)}
+.stat-strip span{font-size:11.5px;color:var(--ink-mute);letter-spacing:.03em}
+
+/* ---------- 심도 배지 (표준 요소 · 타이포 중심) ---------- */
+.depth-badge{
+  border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);
+  padding:28px 0;display:flex;align-items:center;gap:28px;flex-wrap:wrap;
+}
+.depth-badge .db-value{
+  font-size:52px;font-weight:800;color:var(--ink);line-height:1;flex:none;
+}
+.depth-badge .db-value .unit{font-size:22px;color:var(--red);margin-left:2px}
+.depth-badge .db-divider{width:1px;align-self:stretch;background:var(--line);flex:none}
+.depth-badge .db-body{flex:1 1 260px;min-width:0}
+.depth-badge .db-eyebrow{
+  display:block;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--red);margin-bottom:8px;
+}
+.depth-badge .db-compare{font-size:13.5px;color:var(--ink-soft);max-width:520px;margin:0}
+
+/* ---------- 증상 (정의형 리스트 dl/dt/dd) ---------- */
+.symp-dl{display:grid;grid-template-columns:1fr;gap:0}
+.symp-dl > div{padding:20px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr;gap:6px}
+.symp-dl > div:first-child{border-top:none}
+.symp-dl dt{font-size:15.5px;font-weight:800;display:flex;align-items:center;gap:10px}
+.symp-dl dt::before{content:"";width:6px;height:6px;background:var(--red);flex:none}
+.symp-dl dd{font-size:13.5px;color:var(--ink-mute);padding-left:16px}
+
+/* ---------- 서비스 (아이콘 없는 그리드 타일) ---------- */
+.svc-grid{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+.svc-tile{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:28px 24px}
+.svc-tile .t-num{font-size:34px;font-weight:800;color:var(--red);line-height:1;margin-bottom:16px;display:block}
+.svc-tile h3{font-size:17px;font-weight:800;margin-bottom:10px}
+.svc-tile p{font-size:13.5px;color:var(--ink-soft);margin-bottom:12px}
+.svc-tile ul{list-style:none}
+.svc-tile li{font-size:12.5px;color:var(--ink-mute);padding:5px 0 5px 14px;position:relative}
+.svc-tile li::before{content:"·";position:absolute;left:0;color:var(--red);font-weight:800}
+
+/* ---------- 배수펌프 (표준) ---------- */
+#drain h3{font-size:15px;font-weight:800;margin:0 0 10px;letter-spacing:.02em}
+#drain h3:not(:first-child){margin-top:22px}
+#drain ul{list-style:none}
+#drain li{font-size:14px;color:var(--ink-soft);padding:9px 0;border-top:1px solid var(--line)}
+.drain-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:start}
+.drain-photos{display:flex;flex-direction:column;gap:1px;align-self:start;background:var(--ink)}
+.drain-photo{background:var(--paper);overflow:hidden;align-self:start}
+.drain-photo{position:relative}
+.drain-photo img{aspect-ratio:3/2;width:100%;object-fit:cover;display:block;cursor:zoom-in;transition:transform .3s}
+.drain-photo img:hover{transform:scale(1.03)}
+.drain-photo .zoom-hint{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;pointer-events:none}
+.drain-photo .zoom-hint svg{width:15px;height:15px;stroke:#fff}
+.drain-photo .ph-fallback{
+  aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;
+  background:var(--fog);color:var(--ink-mute);font-size:13px;font-weight:700;
+}
+.drain-photo figcaption{padding:12px 16px;font-size:12px;font-weight:700;color:var(--ink-mute);background:var(--paper)}
+
+/* ---------- 인버터 낙뢰 피해 (표준, 범용) ---------- */
+#surge h3{font-size:15px;font-weight:800;margin:0 0 10px;letter-spacing:.02em}
+#surge h3:not(:first-child){margin-top:22px}
+#surge ul{list-style:none}
+#surge li{font-size:14px;color:var(--ink-soft);padding:9px 0;border-top:1px solid var(--line)}
+.surge-grid{display:grid;grid-template-columns:1fr;gap:28px;align-items:start}
+.surge-highlight{border:2px solid var(--ink);padding:28px 24px;align-self:start}
+.surge-highlight .sh-eyebrow{
+  display:block;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--red);margin-bottom:16px;
+}
+.sh-steps{list-style:none}
+.sh-steps li{
+  display:flex;gap:14px;align-items:flex-start;font-size:13.5px;color:var(--ink-soft);
+  padding:12px 0;border-top:1px solid var(--line);
+}
+.sh-steps li:first-child{border-top:none}
+.sh-num{flex:none;font-size:14px;font-weight:800;color:var(--red);width:22px}
+.sh-note{font-size:12px;color:var(--ink-mute);margin-top:18px;line-height:1.6}
+
+/* ---------- 출장 권역 (이천 자체 권역 우선, 미니멀 리스트) ---------- */
+.area-list{list-style:none}
+.area-list li{
+  display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap;
+  padding:18px 0;border-top:1px solid var(--line);
+}
+.area-list li:first-child{border-top:1px solid var(--ink)}
+.area-list li:last-child{border-bottom:1px solid var(--ink)}
+.area-list .towns{font-size:15px;font-weight:800;flex:1 1 260px}
+.area-list .desc{font-size:13px;color:var(--ink-mute);flex:2 1 320px}
+.area-list .tag{
+  flex:none;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--red);
+  text-transform:uppercase;
+}
+.area-note{font-size:13px;color:var(--ink-mute);margin-top:18px}
+
+/* ---------- 작업 사례 ---------- */
+.case-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--ink);border:1px solid var(--ink)}
+.case{background:var(--paper);padding:24px}
+.case .photo{
+  aspect-ratio:16/9;background:var(--fog);display:flex;align-items:center;justify-content:center;
+  color:var(--ink-mute);font-size:13px;font-weight:700;overflow:hidden;margin-bottom:16px;
+}
+.case .photo img{width:100%;height:100%;object-fit:cover}
+.case .meta{font-size:11px;font-weight:800;color:var(--red);margin-bottom:8px;letter-spacing:.06em;text-transform:uppercase}
+.case h3{font-size:16.5px;font-weight:800;margin-bottom:8px}
+.case p{font-size:13.5px;color:var(--ink-soft)}
+
+/* ---------- 요금 ---------- */
+.price-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--ink);border:1px solid var(--ink)}
+.price-tile{background:var(--paper);padding:24px}
+.price-tile h3{font-size:15px;font-weight:800;margin-bottom:10px}
+.price-tile p{font-size:13.5px;color:var(--ink-soft);line-height:1.65}
+.price-note{font-size:13px;color:var(--ink-mute);margin-top:18px}
+
+/* ---------- faq ---------- */
+.faq details{border-top:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--ink)}
+.faq details:last-child{border-bottom:1px solid var(--ink)}
+.faq summary{
+  cursor:pointer;padding:18px 0;font-size:15px;font-weight:700;
+  list-style:none;position:relative;padding-right:32px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  font-size:20px;color:var(--red);font-weight:400;
+}
+.faq details[open] summary::after{content:"\2212"}
+.faq .a{padding:0 0 20px;font-size:14px;color:var(--ink-soft)}
+
+/* ---------- CTA ---------- */
+.cta{background:var(--ink);color:#fff;text-align:center}
+.cta .kicker{color:#9c9c9c}
+.cta h2{color:#fff;font-size:27px;max-width:600px;margin:0 auto 12px}
+.cta .sec-lead{color:#c4c4c4;margin-left:auto;margin-right:auto}
+.cta .cta-row{margin-top:22px}
+.cta .btn-call{background:var(--red);border-color:var(--red)}
+.cta .btn-call:hover{background:var(--red-dark);border-color:var(--red-dark)}
+
+/* ---------- footer ---------- */
+footer{background:var(--fog);color:var(--ink-soft);padding:44px 0 40px;font-size:14px;border-top:1px solid var(--ink)}
+.foot-grid{display:grid;grid-template-columns:1fr;gap:26px}
+.foot-name{font-size:18px;font-weight:800;color:var(--ink);margin-bottom:10px}
+footer a{color:var(--red-dark)}
+.foot-item{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px}
+.foot-item svg{width:16px;height:16px;stroke:var(--red);flex:none;margin-top:4px}
+.foot-copy{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-mute)}
+
+/* ---------- mobile call bar ---------- */
+.call-bar{
+  position:fixed;bottom:0;left:0;right:0;z-index:110;
+  display:flex;background:var(--paper);border-top:1px solid var(--ink);
+  height:64px;
+}
+.call-bar a{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+  font-size:15px;font-weight:800;
+}
+.call-bar svg{width:19px;height:19px}
+.call-bar .cb-phone{background:var(--red);color:#fff}
+.call-bar .cb-kakao{background:#FEE500;color:#191919}
+
+/* ================= tablet: 768px ~ ================= */
+@media (min-width:768px){
+  body{padding-bottom:0}
+  .call-bar{display:none}
+  .menu-btn,.m-menu{display:none!important}
+  .nav-links{display:flex}
+  .nav-call{display:inline-flex}
+  section{padding:84px 0}
+  .hero h1{font-size:42px}
+  .symp-dl{grid-template-columns:repeat(2,1fr);column-gap:32px}
+  .symp-dl > div{grid-column:span 1}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .drain-grid{grid-template-columns:1fr 1fr}
+  .surge-grid{grid-template-columns:1.2fr .8fr}
+  .case-grid{grid-template-columns:repeat(3,1fr)}
+  .price-grid{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1.2fr 1fr 1fr}
+}
+
+/* ================= desktop: 1024px ~ ================= */
+@media (min-width:1024px){
+  .hero h1{font-size:48px}
+  .svc-grid{grid-template-columns:repeat(4,1fr)}
+}
+
+
+/* ---------- 사진 라이트박스 (클릭 시 확대) ---------- */
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(15,15,15,.92);display:none;align-items:center;justify-content:center;padding:24px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(920px,92vw);max-height:88vh;width:auto;object-fit:contain;border-radius:4px}
+.lightbox-close{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);border:none;color:#fff;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lightbox-close:hover{background:rgba(255,255,255,.22)}
+
+/* 작업사례 사진 클릭 확대 */
+.case .photo img[data-lightbox]{cursor:zoom-in;transition:transform .3s}
+.case .photo img[data-lightbox]:hover{transform:scale(1.04)}
