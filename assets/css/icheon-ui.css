@@ -1,0 +1,19 @@
+/* Colour and interaction only; keep Gapyeong layout and type scale. */
+#hero.hub-hero-simple{background:#f7f6f1!important}
+#hero .text-gradient{background:linear-gradient(100deg,#3d695e,#577768)!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
+.hub-eyebrow{color:#526e60!important}.hub-link{color:#3f6557!important}
+.hub-button.primary,.hub-sticky a:not(.kakao){background:#345c51!important;color:#fff!important}
+.hub-section.soft,#cta{background:#f2f5f0!important}.hub-inline-cta{background:#eef4ef;border-color:#d6e2d8}
+.hub-inline-cta strong,.hub-section h2,.hub-cost-intro h2{color:#2c463d!important}
+.hub-card,.hub-mini,.hub-fold{border-color:#dce2d9}.hub-service-icon,.hub-service-list summary:before{color:#6b8266}
+.hub-note{background:#f0f3e9;border-left-color:#789174}.hub-mini[open]>summary{color:#345c51;background:#f2f6ef}
+.hero-media{border-color:#dde3d8}.hub-sticky{background:#fafbf8f7;border-color:#dce3d8}footer{background:#f4f5ef!important}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#4b806d}
+/* Motion owns disclosure height; no competing legacy entrance animations. */
+.hub-reveal,details[open]>div{animation:none!important}.hub-card,.hub-case img{transition:none!important}
+.hub-card:hover{box-shadow:none!important;transform:none!important}.hub-case:hover img{transform:none}
+.hub-button,.hub-mini>summary{transition:background-color .16s ease!important}.hub-button:hover,.hub-button:active{transform:none!important}
+.hub-mini>summary:after,.hub-fold>summary:after{transition:transform .22s ease}.hub-mini[open]>summary:after,.hub-fold[open]>summary:after{color:#345c51}
+.hero-media video{display:block!important}.hero-media>img{display:none!important}
+@media(hover:hover){.hub-button.primary:hover{background:#25483f!important}.hub-mini>summary:hover{background:#f3f6ef}}
+@media(prefers-reduced-motion:reduce){.hub-button,.hub-mini>summary,.hub-mini>summary:after,.hub-fold>summary:after{transition:none!important}}
